@@ -1,5 +1,7 @@
 # dsh-plan-quota-chip
 
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
+
 Plan quota chip for the DeepSeek Harness web surface: one compact entry in the
 composer dock showing the remaining plan quota across MiniMax and OpenDesign,
 with the full per-provider detail in a click-to-open panel.
